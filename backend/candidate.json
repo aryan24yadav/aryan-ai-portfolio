@@ -1,0 +1,174 @@
+{
+  "personal_info": {
+    "name": "Aryan Yadav",
+    "phone": "+91-9258491251",
+    "email": "aryanrushi2406x@gmail.com",
+    "location": "Silchar, Assam, India",
+    "summary": "B.Tech student in Electronics and Communication Engineering at NIT Silchar (2024–2028), with experience building full-stack web applications and a strong competitive programming and problem-solving background."
+  },
+  "education": [
+    {
+      "institution": "National Institute of Technology, Silchar",
+      "degree": "B.Tech",
+      "branch": "Electronics and Communication Engineering",
+      "start_year": 2024,
+      "graduation_year": 2028,
+      "cgpa": 8.26,
+      "cgpa_scale": 10.0,
+      "location": "Assam, India"
+    }
+  ],
+  "skills": {
+    "programming_languages": ["Java", "Python", "JavaScript", "TypeScript"],
+    "frameworks_and_libraries": [
+      "Node.js",
+      "Express.js",
+      "React.js",
+      "Next.js"
+    ],
+    "databases_and_caching": ["PostgreSQL", "MongoDB", "Redis"],
+    "networking_and_systems": [
+      "REST API Design",
+      "Client-Server Architecture",
+      "Real-Time Communication Protocols",
+      "WebRTC-based SDKs"
+    ],
+    "devops_and_tools": [
+      "Docker",
+      "Git",
+      "GitHub",
+      "JWT Authentication",
+      "Cloudinary"
+    ],
+    "computer_science_fundamentals": [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Operating Systems",
+      "Computer Networks",
+      "DBMS"
+    ],
+    "other": ["Problem-Solving", "BrainStellar"]
+  },
+  "projects": [
+    {
+      "name": "ProjecTrack",
+      "subtitle": "Academic Project Management System",
+      "description": "A full-stack, multi-role academic project management platform for students, teachers, and administrators.",
+      "responsibilities_and_features": [
+        "Architected a multi-role platform with scoped REST API access and role-based dashboards.",
+        "Designed server-side file upload, storage, and retrieval using Multer.",
+        "Applied MongoDB indexing to reduce query latency and improve throughput.",
+        "Implemented real-time notifications and approval/tracking workflows.",
+        "Used JWT authentication and bcrypt password hashing."
+      ],
+      "tech_stack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Multer",
+        "REST APIs",
+        "bcrypt"
+      ],
+      "github_url": "",
+      "live_url": ""
+    },
+    {
+      "name": "ClassSync",
+      "subtitle": "Live Learning Platform",
+      "description": "A real-time collaboration and learning platform supporting live video sessions and chat.",
+      "responsibilities_and_features": [
+        "Built a platform supporting 100+ concurrent users with live video sessions and chat.",
+        "Integrated a WebRTC-based SDK for real-time communication.",
+        "Implemented token-based authentication and role-gated access middleware.",
+        "Deployed the platform to Vercel.",
+        "Incorporated unit testing and systematic debugging."
+      ],
+      "tech_stack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "ZEGOCLOUD SDK",
+        "JWT",
+        "Vercel"
+      ],
+      "github_url": "",
+      "live_url": ""
+    }
+  ],
+  "experience": [],
+  "achievements": [
+    {
+      "platform": "LeetCode",
+      "highest_rating": 1906,
+      "achievement": "Weekly Contest 512: Rank 548",
+      "profile_url": ""
+    },
+    {
+      "platform": "Codeforces",
+      "highest_rating": 1426,
+      "achievement": "Round 1112 (Div. 2): Rank 1888",
+      "profile_url": ""
+    },
+    {
+      "platform": "CodeChef",
+      "highest_rating": 1524,
+      "achievement": "Starters 265: Global Rank 576",
+      "profile_url": ""
+    },
+    {
+      "platform": "AtCoder",
+      "highest_rating": 958,
+      "achievement": "Contest 483: Global Rank 1960",
+      "profile_url": ""
+    },
+    {
+      "achievement": "Solved 1500+ problems across competitive programming platforms, including LeetCode, Codeforces, GeeksforGeeks, and CodeChef."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Coding Track - NITS Hacks 8.0",
+      "issuer": "Unstop",
+      "date": "December 2025",
+      "certificate_url": ""
+    },
+    {
+      "name": "EnCode 2026: Code To Innovate",
+      "issuer": "Unstop",
+      "date": "January 2026",
+      "certificate_url": ""
+    },
+    {
+      "name": "Insomnia’26 (National-Level Programming Contest at IIT Roorkee)",
+      "issuer": "Unstop",
+      "date": "March 2026",
+      "certificate_url": ""
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "role": "Team Member",
+      "event": "FastWeb Hackathon, ECS NIT Silchar",
+      "period": "2024–2025",
+      "description": "Collaborated in a small development team to build and ship a full-stack web application under a tight hackathon deadline."
+    },
+    {
+      "role": "Team Member",
+      "event": "Robo War, N.E.R.D.S, NIT Silchar",
+      "period": "2024–2025",
+      "description": "Contributed to the mechanical design and structural build of a combat robot through testing and competition phases."
+    }
+  ],
+
+  "social_links": {
+    "github": "",
+    "linkedin": "",
+    "leetcode": "",
+    "codeforces": "",
+    "codechef": "",
+    "atcoder": ""
+  }
+}
